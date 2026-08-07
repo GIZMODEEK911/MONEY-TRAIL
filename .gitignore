@@ -1,0 +1,7 @@
+MoneyTrailData/
+dist/
+build/_work/
+.buildenv/
+__pycache__/
+*.pyc
+tests/*.png

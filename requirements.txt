@@ -1,0 +1,18 @@
+# Core — required
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1
+
+# Excel .xls (old format) support — optional
+xlrd>=2.0
+
+# PDF statement extraction — optional, only needed if you import PDFs
+pdfplumber>=0.11
+
+# Native desktop window — optional. Without it MoneyTrail opens in your
+# default browser instead (same app, same data).
+# On Windows this uses the Edge WebView2 runtime, present on Win10/11.
+pywebview>=5.0
+
+# Build only
+pyinstaller>=6.3
